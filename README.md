@@ -84,6 +84,8 @@ An exploratory dashboard was developed to establish a baseline understanding of 
 
 ## SQL — Campaign Performance & Customer Analysis
 
+<img width="476" height="289" alt="image" src="https://github.com/user-attachments/assets/b6219eea-0904-4499-8655-8d68f834f86c" />
+
 SQL was used to quantify patterns identified in Excel and investigate campaign performance and customer behavior in greater detail.
 
 ### Analysis Features
@@ -116,6 +118,8 @@ SQL was used to quantify patterns identified in Excel and investigate campaign p
 
 ## Python — Exploratory Data Analysis
 
+<img width="675" height="415" alt="image" src="https://github.com/user-attachments/assets/43db811b-eee8-4ccc-b423-8a78bc14d85d" />
+
 Python was used to investigate relationships between customer characteristics, purchasing behavior, and campaign engagement.
 
 ### Analysis Features
@@ -127,6 +131,8 @@ Python was used to investigate relationships between customer characteristics, p
 - Customer engagement segmentation
 - Campaign response analysis
 
+<img width="675" height="593" alt="image" src="https://github.com/user-attachments/assets/56f623f1-9b1e-4d68-bc33-a40d881fad25" />
+
 ### Key Findings
 
 - Higher-income customers generally demonstrated greater campaign engagement.
@@ -135,9 +141,13 @@ Python was used to investigate relationships between customer characteristics, p
 - Campaign engagement was concentrated within a relatively small segment of the customer base.
 - Purchase recency showed a weak negative relationship with overall campaign engagement.
 
+<img width="975" height="414" alt="image" src="https://github.com/user-attachments/assets/7410470c-090b-4111-b1f0-2d525334ba59" />
+
 ---
 
 ## Tableau — Customer Engagement and Campaign Performance Insights
+
+<img width="979" height="555" alt="image" src="https://github.com/user-attachments/assets/088ddff2-1bf0-40fc-92cd-04ef8d358dd7" />
 
 An interactive Tableau dashboard was developed to synthesize the findings into a centralized reporting tool, allowing stakeholders to explore customer segments, purchasing behavior, and campaign performance.
 
