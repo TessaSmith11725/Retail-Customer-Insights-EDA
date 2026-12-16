@@ -62,6 +62,9 @@ The dataset was provided by Fullstack Academy as part of the Data Analytics Cert
 
 ## Excel — Initial Data Exploration
 
+<img width="979" height="425" alt="image" src="https://github.com/user-attachments/assets/d39b80db-6d05-4f44-b841-0b36a71a3671" />
+
+
 An exploratory dashboard was developed to establish a baseline understanding of customer demographics, purchasing behavior, and campaign engagement.
 
 ### Analysis Features
