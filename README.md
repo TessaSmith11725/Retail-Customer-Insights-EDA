@@ -48,6 +48,12 @@ The dataset includes:
 - Purchase recency
 - Marketing campaign responses
 
+### Data Availability
+
+The dataset used in this project was provided by Fullstack Academy as part of the Data Analytics Certification Program. The original dataset is not included in this repository out of respect for data ownership and distribution rights.
+
+The analytical methodology, visualizations, and findings are documented to demonstrate the workflow and skills applied throughout the project.
+
 ### Data Cleaning & Validation
 
 - Removed one suspected income data entry error of $666,666
