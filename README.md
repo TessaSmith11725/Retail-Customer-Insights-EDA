@@ -327,12 +327,13 @@ Further analysis using exclusively historical campaign responses would also help
 
 ---
 
+
 ## About This Project
 
-This project was completed as the capstone for the Fullstack Academy Data Analytics Certification Program.
+Completed in April 2026 as the capstone project for the Fullstack Academy Data Analytics Certification Program.
 
-It demonstrates an end-to-end analytical workflow, from data cleaning and initial exploration through SQL analysis, statistical exploration, interactive dashboard development, and strategic business recommendations.
+This project demonstrates an end-to-end analytical workflow, from data cleaning and initial exploration through SQL analysis, statistical exploration, interactive dashboard development, and strategic business recommendations.
 
-The objective was not simply to visualize data, but to translate customer behavior and marketing performance into meaningful insights that could support business decision-making.
+The objective was not simply to visualize data, but to translate customer behavior and marketing performance into actionable business insights.
 
 **Author:** Tessa Smith
